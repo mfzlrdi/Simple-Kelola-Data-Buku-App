@@ -6,7 +6,7 @@
 package com.dataBuku;
 /**
  *
- * @author YUNI
+ * @author Corvoo
  */
 public class hal_utama extends javax.swing.JFrame {
     /**

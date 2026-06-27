@@ -4,6 +4,7 @@
  * and open the template in the editor.
  */
 package com.dataBuku;
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.ResultSet;
@@ -13,31 +14,32 @@ import javax.swing.JOptionPane;
 
 /**
  *
- * @author YUNI
+ * @author Corvoo
  */
 public class konek {
     Connection connect;
     Statement sttmnt;
     ResultSet rslt;
-    private static Connection koneksi;  
-    public static Connection getKoneksi(){
-        try{
+    private static Connection koneksi;
+
+    public static Connection getKoneksi() {
+        try {
             String url = "jdbc:mysql://localhost:3306/kelola_buku";
             String user = "root";
             String password = "";
-            
+
             DriverManager.registerDriver(new com.mysql.jdbc.Driver());
-            koneksi = DriverManager.getConnection(url,user,password);
+            koneksi = DriverManager.getConnection(url, user, password);
             System.out.println("Koneksi berhasil");
-            
-        }catch(Exception e){
+
+        } catch (Exception e) {
             System.out.println("Koneksi Gagal");
-        }return koneksi;
-    
+        }
+        return koneksi;
+
     }
 
     void koneksi() {
-        throw new UnsupportedOperationException("Not supported yet."); 
+        throw new UnsupportedOperationException("Not supported yet.");
     }
 }
-

@@ -4,9 +4,10 @@
  * and open the template in the editor.
  */
 package com.dataBuku;
+
 /**
  *
- * @author YUNI
+ * @author Corvoo
  */
 import java.sql.Connection;
 import java.sql.DriverManager;
@@ -19,14 +20,14 @@ public class Koneksi {
      */
     Connection con;
     Statement stm;
-    
+
     public void config() {
-      try {
-          Class.forName("com.mysql.jdbc.Driver");
-          con=DriverManager.getConnection("jdbc:mysql://localhost/kelola_buku","root","");
-          stm = con.createStatement();
+        try {
+            Class.forName("com.mysql.jdbc.Driver");
+            con = DriverManager.getConnection("jdbc:mysql://localhost/kelola_buku", "root", "");
+            stm = con.createStatement();
         } catch (Exception e) {
-            JOptionPane.showMessageDialog(null, "koneksi gagal "+e.getMessage());
+            JOptionPane.showMessageDialog(null, "koneksi gagal " + e.getMessage());
         }
     }
 }
