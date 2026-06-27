@@ -36,7 +36,7 @@
 
 ```
 Kelola Data Buku/
-├── build/                          # Hasil compile (auto-generated)
+├── build/                          
 ├── IReport/                        # Plugin & komponen JasperReport untuk NetBeans
 ├── library/                        # Library eksternal
 │   ├── commons-beanutils-1.8.2.jar
